@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📸 My Image Gallery</h1>
+        <p>Explore the beauty of nature and life ✨</p>
+    </header>
+
+    <div class="filters">
+        <button class="active" onclick="filterImages('all', this)">All</button>
+        <button onclick="filterImages('nature', this)">Nature</button>
+        <button onclick="filterImages('animals', this)">Animals</button>
+        <button onclick="filterImages('travel', this)">Travel</button>
+    </div>
+
+    <div class="gallery">
+
+        <!-- Nature Images -->
+        <div class="image-box" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                 alt="Beautiful Sunrise" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image-box" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                 alt="Beautiful Sunset" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image-box" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=600"
+                 alt="Beautiful Moon" onclick="openLightbox(this)">
+        </div>
+
+        <!-- Animal Images -->
+        <div class="image-box" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=600"
+                 alt="Cute Rabbit" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image-box" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600"
+                 alt="Cute Cat" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image-box" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600"
+                 alt="Beautiful Lion" onclick="openLightbox(this)">
+        </div>
+
+        <!-- Travel Images -->
+        <div class="image-box" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600"
+                 alt="Travelling with Friends" onclick="openLightbox(this)">
+        </div>
+
+        <div class="image-box" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=600"
+                 alt="Travelling with Family" onclick="openLightbox(this)">
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closeLightbox()">×</span>
+
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+
+        <img id="lightboxImage" src="" alt="Image Preview">
+
+        <button class="next" onclick="changeImage(1)">❯</button>
+    </div>
+
+    <footer>
+        <p>Created by Riza ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
